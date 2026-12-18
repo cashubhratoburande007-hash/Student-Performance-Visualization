@@ -1,17 +1,19 @@
-# Student Performance Visualization 📊
+# 📊 Student Performance Visualization
 
-## About the Project
+A Python-based data analysis and visualization project that analyzes student marks using **Pandas** and creates charts using **Matplotlib**.
 
-This is a Python-based data analysis and visualization project that analyzes student marks using Pandas and creates graphs using Matplotlib.
+## 🚀 Project Overview
 
-## Technologies Used
+This project analyzes student performance from a CSV dataset. It calculates total and average marks, compares subject performance, and identifies the class topper.
+
+## 🛠️ Technologies Used
 
 - Python
 - Pandas
 - Matplotlib
 - CSV Dataset
 
-## Project Features
+## ✨ Features
 
 - Reads student data from a CSV file.
 - Calculates total and average marks.
@@ -19,12 +21,12 @@ This is a Python-based data analysis and visualization project that analyzes stu
 - Identifies the class topper.
 - Calculates class average.
 - Displays highest and lowest marks.
-- Generates visual charts.
+- Generates visual charts for performance analysis.
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
-Student_Performance_Visualization/
+Student-Performance-Visualization/
 │
 ├── python_63_student_visualization.py
 ├── student_data.csv
@@ -34,7 +36,7 @@ Student_Performance_Visualization/
 └── README.md
 ```
 
-## Visualizations
+## 📈 Project Visualizations
 
 ### 1. Total Marks
 
@@ -48,30 +50,47 @@ Student_Performance_Visualization/
 
 ![Average Marks](average_marks.png)
 
-## How to Run
+## ⚙️ How to Run
 
-1. Install the required libraries:
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/cashubhratoburande007-hash/Student-Performance-Visualization.git
+```
+
+**2. Open the project folder**
+
+```bash
+cd Student-Performance-Visualization
+```
+
+**3. Install required libraries**
 
 ```bash
 pip install pandas matplotlib
 ```
 
-2. Run the Python file:
+**4. Run the Python file**
 
 ```bash
 python python_63_student_visualization.py
 ```
 
-## Learning Outcomes
+## 📚 Learning Outcomes
 
 - Data analysis using Pandas.
 - Data visualization using Matplotlib.
-- Reading CSV files.
-- Finding maximum and minimum values.
+- Reading and processing CSV files.
+- Calculating statistical values.
 - Working with datasets.
+- Creating charts to understand data.
 
-## Author
+## 👨‍💻 Author
 
-Shubhrato Burande
+**Shubhrato Burande**
 
 B.Tech – Artificial Intelligence & Machine Learning
+
+Aspiring AI/ML Engineer
+
+[GitHub Profile](https://github.com/cashubhratoburande007-hash)
